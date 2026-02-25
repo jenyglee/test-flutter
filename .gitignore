@@ -137,7 +137,6 @@ app.*.symbols
 !/dev/ci/**/Gemfile.lock
 !.vscode/settings.json
 
-
 # Ignore baseurl.dart file
 lib/config/baseurl.dart
 
@@ -151,3 +150,6 @@ lib/config/baseurl.dart
 /android/app/.cxx
 .cxx
 **/.cxx/
+
+# FVM Version Cache
+.fvm/

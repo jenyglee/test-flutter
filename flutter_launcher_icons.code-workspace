@@ -2,23 +2,21 @@
   "folders": [
     {
       "name": "Flutter Launcher Icons",
-      "path": "."
-    }
+      "path": ".",
+    },
   ],
   "settings": {
     "[dart]": {
       "editor.formatOnSave": true,
-      // "editor.formatOnType": true,
-      "editor.rulers": [
-        120
-      ],
+      "editor.rulers": [120],
       "editor.selectionHighlight": false,
       "editor.suggest.snippetsPreventQuickSuggestions": false,
       "editor.suggestSelection": "first",
       "editor.tabCompletion": "onlySnippets",
-      "editor.wordBasedSuggestions": false,
-      "files.insertFinalNewline": true
+      "editor.wordBasedSuggestions": "off",
+      "files.insertFinalNewline": true,
     },
     "dart.lineLength": 120,
-  }
+    "dart.flutterSdkPath": ".fvm/versions/3.32.4",
+  },
 }
