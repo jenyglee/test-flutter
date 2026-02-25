@@ -1,0 +1,41 @@
+name: Feature Request
+description: 새로운 기능 추가 요청을 위한 템플릿입니다.
+title: "[FEATURE] "
+labels: feature
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 어떤 기능인가요?
+        > 추가하려는 기능에 대해 간결하게 설명해주세요.
+  - type: textarea
+    id: feature_description
+    attributes:
+      label: 기능 설명
+      description: 추가하려는 기능에 대해 구체적으로 설명해주세요.
+      placeholder: "예: 사용자 프로필 편집 기능 개선, 대시보드 UI 개선 등"
+  - type: markdown
+    attributes:
+      value: |
+        ## 작업 상세 내용
+  - type: checklist
+    id: tasks
+    attributes:
+      label: 작업 상세 내용
+      description: 추가 작업 항목을 확인하고 체크해주세요.
+      items:
+        - "TODO"
+        - "TODO"
+        - "TODO"
+  - type: markdown
+    attributes:
+      value: |
+        ## 참고할만한 자료 (선택)
+  - type: textarea
+    id: references
+    attributes:
+      label: 참고 자료
+      description: 관련 링크나 자료를 입력해주세요.
+      placeholder: "예: 관련 문서 링크, 참고 자료 등"

@@ -1,0 +1,5 @@
+<svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="2.5" y="5.5" width="7" height="6" rx="0.5" stroke="#F5F5F5"/>
+<circle cx="6" cy="8.5" r="1" fill="#F5F5F5"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M6 2C4.89543 2 4 2.89543 4 4V6H4.80005V4.2C4.80005 3.53726 5.33731 3 6.00005 3C6.66279 3 7.20005 3.53726 7.20005 4.2V6H8V4C8 2.89543 7.10457 2 6 2Z" fill="#F5F5F5"/>
+</svg>

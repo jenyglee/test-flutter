@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "78250002277",
+    "project_id": "plandar-owner",
+    "storage_bucket": "plandar-owner.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78250002277:android:a638ec401c4cb94f39c38c",
+        "android_client_info": {
+          "package_name": "kr.co.huuimcm.plandarowner.plandar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ-fXa95t3gmZQA7HYbsj7QBLYX9u2JiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+

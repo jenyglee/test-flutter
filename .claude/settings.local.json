@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter build:*)",
+      "Bash(git checkout:*)",
+      "Bash(./gradlew --stop)",
+      "Read(//Users/dev/.pub-cache/hosted/pub.dev/app_settings-5.1.1/android/**)",
+      "Bash(cat:*)",
+      "Bash(flutter:*)",
+      "Bash(./gradlew:*)",
+      "WebFetch(domain:kr.object.ncloudstorage.com)",
+      "Bash(dart analyze:*)",
+      "Bash(xcrun simctl boot:*)",
+      "Bash(open:*)",
+      "mcp__ide__getDiagnostics"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

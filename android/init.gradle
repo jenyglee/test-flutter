@@ -1,0 +1,7 @@
+// Gradle init script to work around Flutter plugin afterEvaluate timing issue
+allprojects {
+    // Delay project evaluation
+    gradle.projectsEvaluated {
+        println "Projects evaluated"
+    }
+}

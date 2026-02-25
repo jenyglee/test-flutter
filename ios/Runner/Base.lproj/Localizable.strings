@@ -1,0 +1,7 @@
+/* 
+  Localizable.strings
+  Runner - Base
+*/
+
+/* App name */
+"CFBundleDisplayName" = "플랜더오너";
