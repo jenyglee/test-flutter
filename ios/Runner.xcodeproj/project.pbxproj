@@ -9,16 +9,28 @@
 /* Begin PBXBuildFile section */
 		08C9812F80AB31EFE8B7FE5F /* Pods_RunnerTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AD101DE21F0AD740023B99C8 /* Pods_RunnerTests.framework */; };
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
+		29FF715559A6CA4BA9763AC3 /* productionProfile.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 285F4ACF05498CC9E67E34A4 /* productionProfile.xcconfig */; };
 		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
+		47B6F3F6B9B63B9735C956B3 /* stagingDebug.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 5AA40695956E4D27B04B0BA4 /* stagingDebug.xcconfig */; };
+		5B5FC935EE145361DC254CF4 /* developmentLaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 35FC80B188723B644BDE1F3B /* developmentLaunchScreen.storyboard */; };
+		5E7B9D3338F650E558B26AED /* productionDebug.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = D991FFCE4B1D52AA7788AFA2 /* productionDebug.xcconfig */; };
+		60C9900EFC772A35F9899388 /* stagingRelease.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = DEDD8AECAD0CE16C4A7104B0 /* stagingRelease.xcconfig */; };
 		6537F18A22821CC4149A68D0 /* Pods_ImageNotification.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 113FA6F54881BC9F27EED3CD /* Pods_ImageNotification.framework */; };
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
+		82AB57BF04357F512699B2D5 /* stagingProfile.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = B377F9F8709086648A99053E /* stagingProfile.xcconfig */; };
+		90704BD1DC37C757170461B9 /* developmentDebug.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 71F1067A76CCFCB787906BA4 /* developmentDebug.xcconfig */; };
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		A754D6C9774ADDE85221C9CB /* productionLaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EE4ADA4EA31BD1E9E51A3631 /* productionLaunchScreen.storyboard */; };
+		AFE02D7DDDED5FE4C7D9EFFE /* productionRelease.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 8A148D86388EBDEB1743F386 /* productionRelease.xcconfig */; };
+		C537A39C06D394B44C4E8C6E /* stagingLaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6D2A9AC6B411E45A9A35305F /* stagingLaunchScreen.storyboard */; };
+		C67D5498D2B921F67A0E4AE6 /* developmentProfile.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = E741ED4BB6341960095A507A /* developmentProfile.xcconfig */; };
 		D73229002B8C4D1400B2A4E7 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D73228FF2B8C4D1400B2A4E7 /* GoogleService-Info.plist */; };
 		D7FBE56F2BCE98580084D112 /* NotificationService.m in Sources */ = {isa = PBXBuildFile; fileRef = D7FBE56E2BCE98580084D112 /* NotificationService.m */; };
 		D7FBE5732BCE98580084D112 /* ImageNotification.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D7FBE56B2BCE98580084D112 /* ImageNotification.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DCD65D8626997FEF820635A4 /* developmentRelease.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 360E715DE884F8648120698F /* developmentRelease.xcconfig */; };
 		DD544241058C7A572E36009E /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 89A0F9B58F59F082E02B3DA7 /* Pods_Runner.framework */; };
 /* End PBXBuildFile section */
 
@@ -67,16 +79,23 @@
 		113FA6F54881BC9F27EED3CD /* Pods_ImageNotification.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ImageNotification.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
 		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
+		285F4ACF05498CC9E67E34A4 /* productionProfile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = productionProfile.xcconfig; path = Flutter/productionProfile.xcconfig; sourceTree = "<group>"; };
 		2CA69F985CB60DC3E1184042 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
 		331C807B294A618700263BE5 /* RunnerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerTests.swift; sourceTree = "<group>"; };
 		331C8081294A63A400263BE5 /* RunnerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RunnerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		35FC80B188723B644BDE1F3B /* developmentLaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = developmentLaunchScreen.storyboard; path = Runner/developmentLaunchScreen.storyboard; sourceTree = "<group>"; };
+		360E715DE884F8648120698F /* developmentRelease.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = developmentRelease.xcconfig; path = Flutter/developmentRelease.xcconfig; sourceTree = "<group>"; };
 		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
 		51246BA18EF45EE7F875603C /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
+		5AA40695956E4D27B04B0BA4 /* stagingDebug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = stagingDebug.xcconfig; path = Flutter/stagingDebug.xcconfig; sourceTree = "<group>"; };
+		6D2A9AC6B411E45A9A35305F /* stagingLaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = stagingLaunchScreen.storyboard; path = Runner/stagingLaunchScreen.storyboard; sourceTree = "<group>"; };
+		71F1067A76CCFCB787906BA4 /* developmentDebug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = developmentDebug.xcconfig; path = Flutter/developmentDebug.xcconfig; sourceTree = "<group>"; };
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		7AFA3C8E1D35360C0083082E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Release.xcconfig; path = Flutter/Release.xcconfig; sourceTree = "<group>"; };
 		7B77DF5ED7C5CFCC84AF0660 /* Pods-RunnerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.release.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.release.xcconfig"; sourceTree = "<group>"; };
 		89A0F9B58F59F082E02B3DA7 /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A148D86388EBDEB1743F386 /* productionRelease.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = productionRelease.xcconfig; path = Flutter/productionRelease.xcconfig; sourceTree = "<group>"; };
 		8AAEDCA83EF9E7A4E3EEA90C /* Pods-ImageNotification.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ImageNotification.profile.xcconfig"; path = "Target Support Files/Pods-ImageNotification/Pods-ImageNotification.profile.xcconfig"; sourceTree = "<group>"; };
 		90D5859353A765A257D2B203 /* Pods-ImageNotification.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ImageNotification.debug.xcconfig"; path = "Target Support Files/Pods-ImageNotification/Pods-ImageNotification.debug.xcconfig"; sourceTree = "<group>"; };
 		934D8919AB799B48B682FBCC /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
@@ -89,6 +108,7 @@
 		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A965932340FA27E941605370 /* Pods-ImageNotification.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ImageNotification.release.xcconfig"; path = "Target Support Files/Pods-ImageNotification/Pods-ImageNotification.release.xcconfig"; sourceTree = "<group>"; };
 		AD101DE21F0AD740023B99C8 /* Pods_RunnerTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RunnerTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B377F9F8709086648A99053E /* stagingProfile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = stagingProfile.xcconfig; path = Flutter/stagingProfile.xcconfig; sourceTree = "<group>"; };
 		D657F2A0580062099B4BC01A /* Pods-RunnerTests.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.profile.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.profile.xcconfig"; sourceTree = "<group>"; };
 		D73228F12B84B65800B2A4E7 /* RunnerProfile.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RunnerProfile.entitlements; sourceTree = "<group>"; };
 		D73228FF2B8C4D1400B2A4E7 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "../../../../../플랜더 프로젝트 파일/점주/iOS/firebase-key/GoogleService-Info.plist"; sourceTree = "<group>"; };
@@ -97,7 +117,11 @@
 		D7FBE56D2BCE98580084D112 /* NotificationService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NotificationService.h; sourceTree = "<group>"; };
 		D7FBE56E2BCE98580084D112 /* NotificationService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NotificationService.m; sourceTree = "<group>"; };
 		D7FBE5702BCE98580084D112 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D991FFCE4B1D52AA7788AFA2 /* productionDebug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = productionDebug.xcconfig; path = Flutter/productionDebug.xcconfig; sourceTree = "<group>"; };
 		D9B125F9EB097CCA53EB96CD /* Pods-RunnerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.debug.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.debug.xcconfig"; sourceTree = "<group>"; };
+		DEDD8AECAD0CE16C4A7104B0 /* stagingRelease.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = stagingRelease.xcconfig; path = Flutter/stagingRelease.xcconfig; sourceTree = "<group>"; };
+		E741ED4BB6341960095A507A /* developmentProfile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = developmentProfile.xcconfig; path = Flutter/developmentProfile.xcconfig; sourceTree = "<group>"; };
+		EE4ADA4EA31BD1E9E51A3631 /* productionLaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = productionLaunchScreen.storyboard; path = Runner/productionLaunchScreen.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -153,6 +177,15 @@
 				9740EEB21CF90195004384FC /* Debug.xcconfig */,
 				7AFA3C8E1D35360C0083082E /* Release.xcconfig */,
 				9740EEB31CF90195004384FC /* Generated.xcconfig */,
+				71F1067A76CCFCB787906BA4 /* developmentDebug.xcconfig */,
+				E741ED4BB6341960095A507A /* developmentProfile.xcconfig */,
+				360E715DE884F8648120698F /* developmentRelease.xcconfig */,
+				5AA40695956E4D27B04B0BA4 /* stagingDebug.xcconfig */,
+				B377F9F8709086648A99053E /* stagingProfile.xcconfig */,
+				DEDD8AECAD0CE16C4A7104B0 /* stagingRelease.xcconfig */,
+				D991FFCE4B1D52AA7788AFA2 /* productionDebug.xcconfig */,
+				285F4ACF05498CC9E67E34A4 /* productionProfile.xcconfig */,
+				8A148D86388EBDEB1743F386 /* productionRelease.xcconfig */,
 			);
 			name = Flutter;
 			sourceTree = "<group>";
@@ -167,6 +200,9 @@
 				331C8082294A63A400263BE5 /* RunnerTests */,
 				C1A5503A206A5DF9B28B6113 /* Pods */,
 				58C29A123CE921F5271BD9B5 /* Frameworks */,
+				35FC80B188723B644BDE1F3B /* developmentLaunchScreen.storyboard */,
+				6D2A9AC6B411E45A9A35305F /* stagingLaunchScreen.storyboard */,
+				EE4ADA4EA31BD1E9E51A3631 /* productionLaunchScreen.storyboard */,
 			);
 			sourceTree = "<group>";
 		};
@@ -349,6 +385,18 @@
 				97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */,
 				97C146FC1CF9000F007C117D /* Main.storyboard in Resources */,
 				D73229002B8C4D1400B2A4E7 /* GoogleService-Info.plist in Resources */,
+				90704BD1DC37C757170461B9 /* developmentDebug.xcconfig in Resources */,
+				C67D5498D2B921F67A0E4AE6 /* developmentProfile.xcconfig in Resources */,
+				DCD65D8626997FEF820635A4 /* developmentRelease.xcconfig in Resources */,
+				47B6F3F6B9B63B9735C956B3 /* stagingDebug.xcconfig in Resources */,
+				82AB57BF04357F512699B2D5 /* stagingProfile.xcconfig in Resources */,
+				60C9900EFC772A35F9899388 /* stagingRelease.xcconfig in Resources */,
+				5E7B9D3338F650E558B26AED /* productionDebug.xcconfig in Resources */,
+				29FF715559A6CA4BA9763AC3 /* productionProfile.xcconfig in Resources */,
+				AFE02D7DDDED5FE4C7D9EFFE /* productionRelease.xcconfig in Resources */,
+				5B5FC935EE145361DC254CF4 /* developmentLaunchScreen.storyboard in Resources */,
+				C537A39C06D394B44C4E8C6E /* stagingLaunchScreen.storyboard in Resources */,
+				A754D6C9774ADDE85221C9CB /* productionLaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -690,6 +738,95 @@
 			};
 			name = Profile;
 		};
+		4E3F143A40D0988F8CBC33A7 /* Debug-development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F1067A76CCFCB787906BA4 /* developmentDebug.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = "Debug-development";
+		};
+		558D390C01AE247EA751AA62 /* Debug-development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71F1067A76CCFCB787906BA4 /* developmentDebug.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "$(ASSET_PREFIX)AppIcon";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = AppIcon;
+				BUNDLE_ID_SUFFIX = {
+					development = .dev;
+					production = "";
+					staging = .staging;
+				};
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Flutter",
+				);
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Runner/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Flutter",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = kr.co.huuimcm.plandarowner.plandar.dev;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-development";
+		};
 		97C147031CF9000F007C117D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1006,6 +1143,7 @@
 				97C147031CF9000F007C117D /* Debug */,
 				97C147041CF9000F007C117D /* Release */,
 				249021D3217E4FDB00AE95B9 /* Profile */,
+				558D390C01AE247EA751AA62 /* Debug-development */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1016,6 +1154,7 @@
 				97C147061CF9000F007C117D /* Debug */,
 				97C147071CF9000F007C117D /* Release */,
 				249021D4217E4FDB00AE95B9 /* Profile */,
+				4E3F143A40D0988F8CBC33A7 /* Debug-development */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

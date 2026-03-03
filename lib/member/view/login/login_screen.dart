@@ -20,6 +20,7 @@ import 'package:plandar/common/const/router.dart';
 import 'package:plandar/common/const/text_transformer.dart';
 import 'package:plandar/common/provider/mbti_provider.dart';
 import 'package:plandar/config/fcm/fcm_message_handler.dart';
+import 'package:plandar/config/flavors.dart';
 import 'package:plandar/member/component/email_input.dart';
 import 'package:plandar/common/layout/header.dart';
 import 'package:plandar/common/logging/logger.dart';
@@ -33,7 +34,8 @@ import 'package:plandar/member/view/signup/signup_terms_info_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-final emailProvider = StateProvider<String>((ref) => ""); // chooseStore : false, loginChange : true
+final emailProvider = StateProvider<String>(
+    (ref) => ""); // chooseStore : false, loginChange : true
 final domainProvider = StateProvider<String>((ref) => "");
 final passwordProvider = StateProvider<String>((ref) => "");
 var _deviceType = "";
@@ -105,8 +107,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       }
 
       final String accessToken = response.headers['authorization']![0];
-      String refreshToken =
-          response.headers.map['set-cookie']![0].split('refresh_token=')[1].split("; ")[0];
+      String refreshToken = response.headers.map['set-cookie']![0]
+          .split('refresh_token=')[1]
+          .split("; ")[0];
 
       SharedPreferences prefs = await SharedPreferences.getInstance();
       prefs.setBool(LOGIN_CHANGE_KEY, data['loginChange']);
@@ -239,7 +242,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
             ),
             body: SafeArea(
               child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 16.0),
+                padding: const EdgeInsets.symmetric(
+                    horizontal: 16.0, vertical: 16.0),
                 child: Column(
                   children: [
                     const Gap(115),
@@ -256,12 +260,18 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                 email: email,
                                 domain: domain,
                                 onChangeEmail: (String value) {
-                                  ref.read(emailProvider.notifier).state = value;
-                                  ref.read(isIdOrPwErrorProvider.notifier).state = false;
+                                  ref.read(emailProvider.notifier).state =
+                                      value;
+                                  ref
+                                      .read(isIdOrPwErrorProvider.notifier)
+                                      .state = false;
                                 },
                                 onChangeDomain: (String value) {
-                                  ref.read(domainProvider.notifier).state = value;
-                                  ref.read(isIdOrPwErrorProvider.notifier).state = false;
+                                  ref.read(domainProvider.notifier).state =
+                                      value;
+                                  ref
+                                      .read(isIdOrPwErrorProvider.notifier)
+                                      .state = false;
                                 },
                                 isError: isIdOrPwError,
                                 isNoneGap: true,
@@ -277,11 +287,15 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                 hintText: "비밀번호를 입력해 주세요.",
                                 value: password,
                                 onChange: (String value) {
-                                  ref.read(passwordProvider.notifier).state = value;
-                                  ref.read(isIdOrPwErrorProvider.notifier).state = false;
+                                  ref.read(passwordProvider.notifier).state =
+                                      value;
+                                  ref
+                                      .read(isIdOrPwErrorProvider.notifier)
+                                      .state = false;
                                 },
                                 inputFormatters: [
-                                  FilteringTextInputFormatter.deny(RegExp(r'\s')),
+                                  FilteringTextInputFormatter.deny(
+                                      RegExp(r'\s')),
                                 ],
                                 isError: isIdOrPwError,
                                 onSubmitted: (String value) {
@@ -295,14 +309,17 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             // 자동 로그인 체크박스
                             GestureDetector(
                               onTap: () {
-                                ref.read(autoLoginProvider.notifier).state = !isAuto;
+                                ref.read(autoLoginProvider.notifier).state =
+                                    !isAuto;
                               },
                               child: Column(
                                 children: [
                                   CheckBoxCustomInLogin(
                                     label: "로그인 상태 유지",
                                     onCheck: (bool value) async {
-                                      ref.read(autoLoginProvider.notifier).state = value;
+                                      ref
+                                          .read(autoLoginProvider.notifier)
+                                          .state = value;
                                       SharedPreferences prefs =
                                           await SharedPreferences.getInstance();
                                       prefs.setBool(AUTO_LOGIN_KEY, value);
@@ -325,7 +342,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                     onPress: () async {
                                       if (isLoading) return;
                                       onLoading();
-                                      await _login("${email}@${domain}", password);
+                                      await _login(
+                                          "${email}@${domain}", password);
                                     },
                                     disabled: email.isEmpty || password.isEmpty,
                                     isLoading: isLoading,
@@ -337,8 +355,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                       ButtonText(
                                         title: "회원가입",
                                         onPress: () {
-                                          ref.read(isIdOrPwErrorProvider.notifier).state = false;
-                                          GoRouter.of(context).pushNamed(signupFirstEmail);
+                                          ref
+                                              .read(isIdOrPwErrorProvider
+                                                  .notifier)
+                                              .state = false;
+                                          GoRouter.of(context)
+                                              .pushNamed(signupFirstEmail);
                                         },
                                       ),
                                       const Gap(30),
@@ -351,16 +373,20 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                       ButtonText(
                                         title: "계정 찾기",
                                         onPress: () {
-                                          ref.read(isIdOrPwErrorProvider.notifier).state = false;
-                                          GoRouter.of(context)
-                                              .pushNamed(findIdAndPasswordRouteName);
+                                          ref
+                                              .read(isIdOrPwErrorProvider
+                                                  .notifier)
+                                              .state = false;
+                                          GoRouter.of(context).pushNamed(
+                                              findIdAndPasswordRouteName);
                                         },
                                       ),
                                     ],
                                   ),
                                   const Gap(75),
                                   Padding(
-                                    padding: EdgeInsets.symmetric(vertical: 0.0, horizontal: 16.0),
+                                    padding: EdgeInsets.symmetric(
+                                        vertical: 0.0, horizontal: 16.0),
                                     child: Row(
                                       children: [
                                         // 왼쪽 선
@@ -372,10 +398,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                         ),
                                         // OR 텍스트
                                         Padding(
-                                          padding: EdgeInsets.symmetric(horizontal: 8.0),
+                                          padding: EdgeInsets.symmetric(
+                                              horizontal: 8.0),
                                           child: Text(
                                             'OR',
-                                            style: PlandarTextStyles.getTextStyle(
+                                            style:
+                                                PlandarTextStyles.getTextStyle(
                                               PlandarTextStyle.body2,
                                               grey600,
                                             ),
@@ -410,7 +438,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             onPress: () async {
                               showModalBottomSheet(
                                 context: context,
-                                isScrollControlled: true, // 키보드 올라와도 시트가 밀리지 않도록
+                                isScrollControlled:
+                                    true, // 키보드 올라와도 시트가 밀리지 않도록
                                 backgroundColor: white, // 모서리 둥글게 하려면 투명
                                 builder: (context) {
                                   return DraggableScrollableSheet(
@@ -424,14 +453,19 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                           left: 16,
                                           right: 16,
                                           top: 16,
-                                          bottom: MediaQuery.of(context).viewInsets.bottom + 24,
+                                          bottom: MediaQuery.of(context)
+                                                  .viewInsets
+                                                  .bottom +
+                                              24,
                                         ),
                                         decoration: BoxDecoration(
                                           color: backColor2,
                                           borderRadius:
-                                              const BorderRadius.vertical(top: Radius.circular(16)),
+                                              const BorderRadius.vertical(
+                                                  top: Radius.circular(16)),
                                         ),
-                                        child: _ZimusaLoginForm(scrollCtrl: scrollCtrl),
+                                        child: _ZimusaLoginForm(
+                                            scrollCtrl: scrollCtrl),
                                       );
                                     },
                                   );
@@ -442,6 +476,28 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         const Gap(50),
                       ],
                     ),
+                    Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
+                          // '현재 환경: ',
+                          '현재 환경: ${FlavorConfig.instance.name}',
+                          style: const TextStyle(color: Colors.white),
+                        ),
+                        const SizedBox(height: 20),
+                        Text(
+                          // 'API URL:',
+                          'API URL: ${FlavorConfig.instance.apiBaseUrl}',
+                          style: const TextStyle(color: Colors.white),
+                        ),
+                        // 환경에 따라 다른 UI 표시
+                        // if (FlavorConfig.isDevelopment)
+                        //   ElevatedButton(
+                        //     onPressed: () {},
+                        //     child: const Text('개발 전용 기능'),
+                        //   ),
+                      ],
+                    )
                   ],
                 ),
               ),
@@ -588,7 +644,8 @@ class _ZimusaLoginFormState extends ConsumerState<_ZimusaLoginForm> {
             loggerNoStack.d("??지무사 로그인 성공 id : $value");
           });
           final zimusaAccessToken = ref.read(zimusaLoginProvider).zimusaToken;
-          loggerNoStack.d("??지무사 로그인 성공 zimusaAccessToken : $zimusaAccessToken");
+          loggerNoStack
+              .d("??지무사 로그인 성공 zimusaAccessToken : $zimusaAccessToken");
 
           if (zimusaAccessToken != null) {
             // await storage.write(key: ZIMUSA_ACCESS_TOKEN_KEY, value: "Bearer ${zimusaAccessToken}");
@@ -637,7 +694,8 @@ class _ZimusaLoginFormState extends ConsumerState<_ZimusaLoginForm> {
                 Center(
                   child: Text(
                     '지무사 전용 로그인',
-                    style: PlandarTextStyles.getTextStyle(PlandarTextStyle.head3, white),
+                    style: PlandarTextStyles.getTextStyle(
+                        PlandarTextStyle.head3, white),
                   ),
                 ),
                 const Gap(50),
@@ -696,11 +754,13 @@ class _ZimusaLoginFormState extends ConsumerState<_ZimusaLoginForm> {
                     child: _isError
                         ? Text(
                             "아이디 또는 비밀번호가 일치하지 않습니다.",
-                            style: PlandarTextStyles.getTextStyle(PlandarTextStyle.body5, pink300),
+                            style: PlandarTextStyles.getTextStyle(
+                                PlandarTextStyle.body5, pink300),
                           )
                         : Text(
                             "",
-                            style: PlandarTextStyles.getTextStyle(PlandarTextStyle.body5, grey300),
+                            style: PlandarTextStyles.getTextStyle(
+                                PlandarTextStyle.body5, grey300),
                           ),
                   ),
                 ),

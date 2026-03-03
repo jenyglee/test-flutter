@@ -1,0 +1,21 @@
+android {
+    flavorDimensions += "environment"
+
+    productFlavors {
+        development {
+            dimension "environment"
+            applicationId "kr.co.huuimcm.plandarowner.plandar.dev"
+            resValue "string", "app_name", "Plandar Dev"
+        }
+        staging {
+            dimension "environment"
+            applicationId "kr.co.huuimcm.plandarowner.plandar.staging"
+            resValue "string", "app_name", "Plandar Staging"
+        }
+        production {
+            dimension "environment"
+            applicationId "kr.co.huuimcm.plandarowner.plandar"
+            resValue "string", "app_name", "Plandar"
+        }
+    }
+}

@@ -184,6 +184,7 @@ dependencies:
 
   android_intent_plus: ^5.3.0
   tosspayments_widget_sdk_flutter: ^2.1.1
+  flutter_dotenv: ^6.0.0
 
 dependency_overrides:
   app_settings: 5.1.1
@@ -205,6 +206,41 @@ dev_dependencies:
   retrofit_generator: ^8.1.0
 
   flutter_launcher_icons: ^0.13.1
+  flutter_flavorizr: ^2.4.2
+
+flavorizr:
+  app:
+    android:
+      flavorDimensions: 'environment'
+    ios:
+      xcodeproj: 'Runner.xcodeproj'
+      buildSettings:
+        BUNDLE_ID_SUFFIX:
+          development: '.dev'
+          staging: '.staging'
+          production: ''
+  flavors:
+    development:
+      app:
+        name: 'Plandar Dev'
+      android:
+        applicationId: 'kr.co.huuimcm.plandarowner.plandar.dev'
+      ios:
+        bundleId: 'kr.co.huuimcm.plandarowner.plandar.dev'
+    staging:
+      app:
+        name: 'Plandar Staging'
+      android:
+        applicationId: 'kr.co.huuimcm.plandarowner.plandar.staging'
+      ios:
+        bundleId: 'kr.co.huuimcm.plandarowner.plandar.staging'
+    production:
+      app:
+        name: 'Plandar'
+      android:
+        applicationId: 'kr.co.huuimcm.plandarowner.plandar'
+      ios:
+        bundleId: 'kr.co.huuimcm.plandarowner.plandar'
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
